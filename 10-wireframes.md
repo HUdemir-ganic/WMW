@@ -2,7 +2,7 @@
 
 # 10. Wireframes
 
-Een wireframe is een simpele schets van een scherm, zonder kleuren of huisstijl. Het laat zien wat er op het scherm staat en waar. Wij hebben wireframes gemaakt voor zes stories uit het MVP. Ze volgen samen de route van een klant: hij registreert zijn apparaat, ziet het op zijn dashboard, meldt een probleem, volgt de status, krijgt hulp van de chatbot en gebruikt Mijn Coach. De namen en gegevens op de schermen zijn voorbeelden.
+Een wireframe is een simpele schets van een scherm, zonder kleuren of huisstijl. Het laat zien wat er op het scherm staat en waar. Voor zes stories uit het MVP zijn wireframes gemaakt. Dat is met AI gedaan. Ze volgen samen de route van een klant: hij registreert zijn apparaat, ziet het op zijn dashboard, meldt een probleem, volgt de status, krijgt hulp van de chatbot en gebruikt Mijn Coach. De namen en gegevens op de schermen zijn voorbeelden.
 
 ## 10.1 Dashboard met mijn apparaten (user story 4)
 

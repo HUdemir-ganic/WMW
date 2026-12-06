@@ -14,7 +14,7 @@ Elke user story schrijven wij in dezelfde vorm:
 | **Inschatting** | T-shirtmaat: S, M, L of XL. Het gaat om complexiteit, niet om tijd. S is één scherm zonder koppeling. M is een paar schermen of één koppeling. L is meerdere koppelingen of veel logica. XL is te groot en splitsen wij op. |
 | **Acceptatiecriteria** | Per user story: waaraan moet het resultaat voldoen voordat de product owner akkoord geeft? |
 
-De user stories hebben wij gegroepeerd per onderdeel van de app (epic). De inschatting in dit document is een eerste versie. Bij de refinement voor elke sprint schat het ontwikkelteam de stories opnieuw samen in met planning poker. Iedereen legt tegelijk een kaart met een maat neer. Zijn de maten verschillend, dan leggen de hoogste en de laagste uit waarom, en schatten wij opnieuw.
+De user stories zijn gegroepeerd per onderdeel van de app (epic). De stories, de prioriteiten en de inschattingen in dit document zijn met AI opgesteld. Het is een eerste versie. Bij de refinement voor elke sprint schat het ontwikkelteam de stories opnieuw samen in met planning poker. Iedereen legt tegelijk een kaart met een maat neer. Zijn de maten verschillend, dan leggen de hoogste en de laagste uit waarom, en schatten wij opnieuw.
 
 ## 6.2 Product backlog
 

@@ -37,7 +37,7 @@ Deze visie volgt uit de visie van ons bedrijf: een horloge dat niet alleen cijfe
 
 ## 5.4 Controle met de checklist
 
-Wij hebben het board gecontroleerd met de checklist van Roman Pichler (2023).
+Het board is met AI nagelopen met de checklist van Roman Pichler (2023).
 
 | Onderdeel | Voldoet het? | Toelichting |
 |---|---|---|

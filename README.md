@@ -18,7 +18,7 @@
 
 ![MMM-label](mmm-label.png)
 
-Dit document is grotendeels met generatieve AI gemaakt. AI heeft het grootste deel van de tekst geschreven: de hoofdstukken, de user stories en acceptatiecriteria en de niet-functionele eisen. Ook de wireframes, de sitemap, het domeinmodel, het organogram en de BPMN-modellen zijn met AI gemaakt. Ons eigen werk zit in de keuzes en de controle: welk proces de app ondersteunt, Mijn Coach als unieke functie en welke user stories in het MVP horen. Wij hebben de tekst nagelopen en aangepast aan ons bedrijfsplan (versie 2), onze BPM Lifecycle en onze pakketselectie. In onze versiebeheer-Excel staat per onderdeel wie het maakte, wie het nakeek en hoeveel AI daarbij is gebruikt.
+Dit document is grotendeels met generatieve AI gemaakt. AI heeft het grootste deel van de tekst geschreven: de hoofdstukken, de user stories en acceptatiecriteria, de prioriteiten en inschattingen, en de niet-functionele eisen. Ook de wireframes, de sitemap, het domeinmodel, het organogram en de BPMN-modellen zijn met AI gemaakt. AI heeft de tekst ook laten aansluiten op onze eerdere documenten: ons bedrijfsplan (versie 2), onze BPM Lifecycle en onze pakketselectie. Daar komen bijvoorbeeld het proces melding tot oplossing en Mijn Coach vandaan. Wij hebben de tekst nagelopen. In onze versiebeheer-Excel staat per onderdeel wie het maakte, wie het nakeek en hoeveel AI daarbij is gebruikt.
 
 ---
 
