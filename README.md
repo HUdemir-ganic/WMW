@@ -18,7 +18,7 @@
 
 ![MMM-label](mmm-label.png)
 
-Wij hebben generatieve AI gebruikt bij het maken van dit document. AI heeft ons geholpen met de opzet van de hoofdstukken, met het uitschrijven van de user stories en acceptatiecriteria, met de niet-functionele eisen, en met het maken van de wireframes, de sitemap, het domeinmodel en het organogram. Ook hebben wij AI gebruikt om de teksten na te lopen op spelling en grammatica. De keuzes in dit document hebben wij als team gemaakt: welk proces de app ondersteunt, welke unieke functionaliteit wij toevoegen en welke user stories in de eerste versie horen. De gegevens over ons bedrijf komen uit ons bedrijfsplan (versie 2), onze BPM Lifecycle en onze pakketselectie. Het versiebeheer van dit document staat in onze versiebeheer-Excel.
+Dit document is grotendeels met generatieve AI gemaakt. AI heeft het grootste deel van de tekst geschreven: de hoofdstukken, de user stories en acceptatiecriteria en de niet-functionele eisen. Ook de wireframes, de sitemap, het domeinmodel, het organogram en de BPMN-modellen zijn met AI gemaakt. Ons eigen werk zit in de keuzes en de controle: welk proces de app ondersteunt, Mijn Coach als unieke functie en welke user stories in het MVP horen. Wij hebben de tekst nagelopen en aangepast aan ons bedrijfsplan (versie 2), onze BPM Lifecycle en onze pakketselectie. In onze versiebeheer-Excel staat per onderdeel wie het maakte, wie het nakeek en hoeveel AI daarbij is gebruikt.
 
 ---
 
