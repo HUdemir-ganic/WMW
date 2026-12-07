@@ -14,7 +14,7 @@ Daarnaast lopen er al twee andere IT-projecten. Met Odoo komen klantgegevens, or
 
 In dit document beschrijven wij wat de app moet doen, voor wie, en waarom. Het document is bedoeld voor:
 
-- **het ontwikkelteam** dat de app bouwt: de user stories, het domeinmodel, de sitemap en de wireframes zijn hun startpunt;
+- **het ontwikkelteam** dat de app bouwt: de user stories, de sitemap en de wireframes zijn hun startpunt;
 - **de commercieel manager en het hoofd IT**: zij zien hoe de app past bij de doelen van Watch My Watch en wat er nodig is van hun afdelingen;
 - **de directie en de raad van commissarissen**: zij zien welke keuzes wij maken en wat de app het bedrijf oplevert.
 
@@ -43,7 +43,6 @@ Wij beschrijven de hele app in user stories, maar wij werken de eerste versie (h
 | 5. Productvisie | Het Product Vision Board van de app |
 | 6. User stories | De wensen per gebruiker, met acceptatiecriteria en inschatting |
 | 7. DoR en DoD | Wanneer een user story klaar is om te bouwen en wanneer hij af is |
-| 8. Domeinmodel | De belangrijkste gegevens in de app en hoe ze samenhangen |
-| 9. Sitemap | De schermen van de app en hoe ze aan elkaar hangen |
-| 10. Wireframes | Schetsen van de belangrijkste schermen |
-| 11. Bronnen | De bronnen die wij hebben gebruikt |
+| 8. Sitemap | De schermen van de app en hoe ze aan elkaar hangen |
+| 9. Wireframes | Schetsen van de belangrijkste schermen |
+| 10. Bronnen | De bronnen die wij hebben gebruikt |

@@ -1,14 +1,14 @@
 [← Terug naar de inhoudsopgave](README.md)
 
-# 10. Wireframes
+# 9. Wireframes
 
 Een wireframe is een simpele schets van een scherm, zonder kleuren of huisstijl. Het laat zien wat er op het scherm staat en waar. Voor zes stories uit het MVP zijn wireframes gemaakt. Dat is met AI gedaan. Ze volgen samen de route van een klant: hij registreert zijn apparaat, ziet het op zijn dashboard, meldt een probleem, volgt de status, krijgt hulp van de chatbot en gebruikt Mijn Coach. De namen en gegevens op de schermen zijn voorbeelden.
 
-## 10.1 Dashboard met mijn apparaten (user story 4)
+## 9.1 Dashboard met mijn apparaten (user story 4)
 
 ![Wireframe dashboard](wireframe-01.png)
 
-*Figuur 10.1. Het startscherm met de apparaten van de klant.*
+*Figuur 9.1. Het startscherm met de apparaten van de klant.*
 
 | | |
 |---|---|
@@ -18,11 +18,11 @@ Een wireframe is een simpele schets van een scherm, zonder kleuren of huisstijl.
 
 ---
 
-## 10.2 Apparaat registreren met een QR-code (user story 3)
+## 9.2 Apparaat registreren met een QR-code (user story 3)
 
 ![Wireframe apparaat registreren](wireframe-02.png)
 
-*Figuur 10.2. Een apparaat registreren door de QR-code te scannen.*
+*Figuur 9.2. Een apparaat registreren door de QR-code te scannen.*
 
 | | |
 |---|---|
@@ -32,11 +32,11 @@ Een wireframe is een simpele schets van een scherm, zonder kleuren of huisstijl.
 
 ---
 
-## 10.3 Probleem melden (user story 5)
+## 9.3 Probleem melden (user story 5)
 
 ![Wireframe probleem melden](wireframe-03.png)
 
-*Figuur 10.3. Een probleem melden met foto's.*
+*Figuur 9.3. Een probleem melden met foto's.*
 
 | | |
 |---|---|
@@ -46,11 +46,11 @@ Een wireframe is een simpele schets van een scherm, zonder kleuren of huisstijl.
 
 ---
 
-## 10.4 Status van mijn melding volgen (user story 7)
+## 9.4 Status van mijn melding volgen (user story 7)
 
 ![Wireframe status volgen](wireframe-04.png)
 
-*Figuur 10.4. De tijdlijn van een melding.*
+*Figuur 9.4. De tijdlijn van een melding.*
 
 | | |
 |---|---|
@@ -60,11 +60,11 @@ Een wireframe is een simpele schets van een scherm, zonder kleuren of huisstijl.
 
 ---
 
-## 10.5 Chatbot en live chat (user story 8 en 11)
+## 9.5 Chatbot en live chat (user story 8 en 11)
 
 ![Wireframe chatbot](wireframe-05.png)
 
-*Figuur 10.5. Een gesprek met de chatbot, met de keuze voor een live chat.*
+*Figuur 9.5. Een gesprek met de chatbot, met de keuze voor een live chat.*
 
 | | |
 |---|---|
@@ -74,11 +74,11 @@ Een wireframe is een simpele schets van een scherm, zonder kleuren of huisstijl.
 
 ---
 
-## 10.6 Weekplan van Mijn Coach (user story 9)
+## 9.6 Weekplan van Mijn Coach (user story 9)
 
 ![Wireframe Mijn Coach](wireframe-06.png)
 
-*Figuur 10.6. Het scherm van Mijn Coach met het advies van vandaag en het weekplan.*
+*Figuur 9.6. Het scherm van Mijn Coach met het advies van vandaag en het weekplan.*
 
 | | |
 |---|---|

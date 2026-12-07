@@ -18,7 +18,7 @@
 
 ![MMM-label](mmm-label.png)
 
-Dit document is grotendeels met generatieve AI gemaakt. AI heeft het grootste deel van de tekst geschreven: de hoofdstukken, de user stories en acceptatiecriteria, de prioriteiten en inschattingen, en de niet-functionele eisen. Ook de wireframes, de sitemap, het domeinmodel, het organogram en de BPMN-modellen zijn met AI gemaakt. AI heeft de tekst ook laten aansluiten op onze eerdere documenten: ons bedrijfsplan (versie 2), onze BPM Lifecycle en onze pakketselectie. Daar komen bijvoorbeeld het proces melding tot oplossing en Mijn Coach vandaan. Wij hebben de tekst nagelopen. In onze versiebeheer-Excel staat per onderdeel wie het maakte, wie het nakeek en hoeveel AI daarbij is gebruikt.
+Dit document is grotendeels met generatieve AI gemaakt. AI heeft het grootste deel van de tekst geschreven: de hoofdstukken, de user stories en acceptatiecriteria, de prioriteiten en inschattingen, en de niet-functionele eisen. Ook de wireframes, de sitemap, het organogram en de BPMN-modellen zijn met AI gemaakt. AI heeft de tekst ook laten aansluiten op onze eerdere documenten: ons bedrijfsplan (versie 2), onze BPM Lifecycle en onze pakketselectie. Daar komen bijvoorbeeld het proces melding tot oplossing en Mijn Coach vandaan. Wij hebben de tekst nagelopen. In onze versiebeheer-Excel staat per onderdeel wie het maakte, wie het nakeek en hoeveel AI daarbij is gebruikt.
 
 ---
 
@@ -31,9 +31,8 @@ Dit document is grotendeels met generatieve AI gemaakt. AI heeft het grootste de
 5. [Productvisie](05-productvisie.md)
 6. [User stories](06-user-stories.md)
 7. [Definition of Ready en Definition of Done](07-dor-dod.md)
-8. [Domeinmodel](08-domeinmodel.md)
-9. [Sitemap](09-sitemap.md)
-10. [Wireframes](10-wireframes.md)
-11. [Bronnen](11-bronnen.md)
+8. [Sitemap](08-sitemap.md)
+9. [Wireframes](09-wireframes.md)
+10. [Bronnen](10-bronnen.md)
 
 De BPMN-modellen uit hoofdstuk 4 staan ook als bestand in deze repository: [ist-proces.bpmn](ist-proces.bpmn) en [soll-proces.bpmn](soll-proces.bpmn). Die kun je openen in bpmn.io.

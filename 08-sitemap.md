@@ -1,6 +1,6 @@
 [← Terug naar de inhoudsopgave](README.md)
 
-# 9. Sitemap
+# 8. Sitemap
 
 De sitemap laat zien welke schermen de app heeft en hoe je van het ene naar het andere scherm gaat. Onderaan de app staat een vaste menubalk met vijf knoppen: Home, Coach, Hulp, Winkel en Profiel. Vanuit elk scherm kom je dus met één tik terug op een hoofdscherm.
 
@@ -47,9 +47,9 @@ flowchart LR
     Profiel --> Weergave[Weergave en tekstgrootte]
 ```
 
-*Figuur 9.1. De sitemap van de app.*
+*Figuur 8.1. De sitemap van de app.*
 
-## 9.1 Toelichting
+## 8.1 Toelichting
 
 | Scherm | Wat de gebruiker hier doet | Bijbehorende user stories |
 |---|---|---|

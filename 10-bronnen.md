@@ -1,6 +1,6 @@
 [← Terug naar de inhoudsopgave](README.md)
 
-# 11. Bronnen
+# 10. Bronnen
 
 - Autoriteit Persoonsgegevens. (z.d.). *Gezondheidsgegevens*. https://www.autoriteitpersoonsgegevens.nl
 - Cohn, M. (2004). *User stories applied: For agile software development*. Addison-Wesley.
