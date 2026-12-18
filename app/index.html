@@ -27,6 +27,7 @@ html.hc{--ink:#000;--ink2:#1E2B25;--line:#3A4A43;--soft:#D5DED9;--green:#075540;
 [hidden]{display:none!important}
 html,body{height:100%;margin:0}
 body{background:var(--paper);color:var(--ink);font:400 1rem/1.45 var(--body);-webkit-text-size-adjust:100%}
+html{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.15;margin:0;text-wrap:balance}
 p{margin:0}
 button,input,select,textarea{font:inherit;color:inherit}
@@ -51,7 +52,7 @@ button{cursor:pointer}
 .icon-btn{position:relative;flex:none;width:2.75rem;height:2.75rem;display:grid;place-items:center;border:0;background:transparent;border-radius:50%}
 .icon-btn:hover{background:var(--mint)}
 .badge{position:absolute;top:.25rem;right:.2rem;min-width:1.2rem;height:1.2rem;padding:0 .3rem;border-radius:1rem;background:var(--flame);color:#fff;font:700 .72rem/1.2rem var(--body);text-align:center}
-.screen{flex:1;min-height:0;overflow-y:auto;padding:.3rem 1rem 1.3rem;display:flex;flex-direction:column;gap:.9rem}
+.screen{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:.3rem 1rem 1.3rem;display:flex;flex-direction:column;gap:.9rem}
 .screen:focus{outline:none}
 .screen>*{flex:none}
 .foot{flex:none}
@@ -252,8 +253,8 @@ pre.data{margin:0;background:var(--paper);border:1px solid var(--line);border-ra
 .btn:active,.chip:active,.opt:active,.coach-mini:active,.rate button:active,.add:active,.seg button:active{transform:scale(.965)}
 .icon-btn:active,.tick:active,.tabs button:active{transform:scale(.9)}
 .btn.primary:active{background:var(--green-d)}
-.screen.in>*{animation:rise .3s cubic-bezier(.2,.8,.2,1) both}
-.screen.in>*:nth-child(2){animation-delay:.035s}.screen.in>*:nth-child(3){animation-delay:.07s}.screen.in>*:nth-child(4){animation-delay:.105s}.screen.in>*:nth-child(n+5){animation-delay:.14s}
+.screen.in>*{animation:rise .2s cubic-bezier(.2,.8,.2,1) both}
+.screen.in>*:nth-child(2){animation-delay:.02s}.screen.in>*:nth-child(3){animation-delay:.04s}.screen.in>*:nth-child(n+4){animation-delay:.06s}
 @keyframes rise{from{opacity:.25;transform:translateY(9px)}}
 .screen.in .meter i{animation:grow .7s .12s cubic-bezier(.2,.8,.2,1) both}
 @keyframes grow{from{width:0}}
@@ -387,6 +388,8 @@ a.btn.primary{color:#fff}
 @media (max-width:599px){.bar{padding-top:max(.8rem,env(safe-area-inset-top))}.tabs{padding-bottom:max(.55rem,env(safe-area-inset-bottom))}}
 @media (max-width:900px){.desk{padding-top:max(1rem,env(safe-area-inset-top))}.only-d,.paneelknop{display:none!important}}
 @media (min-width:901px){.only-m{display:none!important}}
+/* Snelheid op telefoons: geen schaduwfilter op de kleine productfoto's, dat kost veel rekenwerk bij scrollen */
+@media (pointer:coarse){.dfoto img,.art.hor .foto{filter:none}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 html.rustig *,html.rustig *::before,html.rustig *::after{animation:none!important;transition:none!important}
 
@@ -1129,6 +1132,8 @@ function toonSheet(){const w=$('#sheet');
 let deskVorig='';
 function toonDesk(){
   const el=$('#desk'),u=me();el.classList.toggle('open',ui.deskOpen);
+  // Snelheid: het werkpaneel alleen opbouwen als het in beeld is. Op een telefoon is het meestal dicht.
+  if(!(smal()?ui.deskOpen:!!S.prefs.paneel)){deskVorig='';ui.flash=null;return;}
   const tabs=[['odoo','Odoo Helpdesk'],['verkoop','Odoo Verkoop'],['stories','User stories'],['demo','Demo']];let b='';
   if(ui.deskTab==='odoo'){const ts=S.tickets.filter(t=>!t.wacht).sort((a,b)=>b.gemaakt-a.gemaakt),open=ts.filter(t=>t.status!=='afgerond').length,c=ts.filter(t=>t.cijfer),gem=c.length?komma((c.reduce((s,t)=>s+t.cijfer,0)/c.length).toFixed(1)):'–';
    b=koppelKaart()+'<div class="odoo-bar"><h3>Helpdesk · klantenservice</h3><span class="stat"><b>'+open+'</b>open</span><span class="stat"><b>'+ts.length+'</b>tickets</span><span class="stat"><b>'+gem+'</b>cijfer klant</span></div><p class="small muted">Zo ziet de klantenservicemedewerker een melding uit de app. Dit paneel bootst Odoo Helpdesk na. Zet een ticket op de volgende status en kijk wat er in de app gebeurt.</p>'
@@ -1304,6 +1309,8 @@ if(verlopen)S.session=null;
 ['click','keydown'].forEach(n=>document.addEventListener(n,()=>{laatst=Date.now();},true));
 setInterval(()=>{if(S.session&&Date.now()-laatst>RUST){S.session=null;ui.stack=[];ui.sheet=null;ui.route='welkom';commit(true);toast('Je bent automatisch uitgelogd, omdat je de app 30 minuten niet gebruikte.');}},20000);
 if(me()){ui.route='home';}
+// Snelheid: de foto's één keer omzetten naar een kort blob-adres.
+try{Object.keys(FOTO).forEach(k=>{if(FOTO[k].indexOf('data:')===0)FOTO[k]=URL.createObjectURL(naarBlob(FOTO[k]));});}catch(e){}
 vulVast();
 {const stand=()=>(ruim()?1:0)+(smal()?0:1);let vorig=stand();window.addEventListener('resize',()=>{const nu=stand();if(nu===vorig)return;vorig=nu;if(!smal())ui.deskOpen=false;toon();});}
 toon(true);
